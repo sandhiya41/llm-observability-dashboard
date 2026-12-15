@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Builds & caches
+frontend/dist/
+frontend/.vite/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets (NEVER commit secrets!)
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+frontend/.env.local
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
