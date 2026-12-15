@@ -1,12 +1,7 @@
-# Render Blueprint for Global Cloud Deployment
-# Deploys Managed PostgreSQL + FastAPI Backend + React Frontend Static Site
-# Note: Review Render plan tiers before creating resources; free/starter tiers avoid unexpected charges.
-
-databases:
-  - name: aetherpulse-postgres
-    databaseName: llm_observability
-    user: aetherpulse_user
-    plan: free
+# Render Blueprint for Global Cloud Deployment (Free Tier)
+# Deploys FastAPI Backend (SQLite on Free Tier) + React Frontend Static Site
+# Note: Render Free Tier allows only 1 free PostgreSQL database per account (used by CyberTrace),
+# so AetherPulse uses its built-in SQLite + auto-seed mode on Free Tier.
 
 services:
   - type: web
@@ -24,9 +19,7 @@ services:
       - key: SECRET_KEY
         generateValue: true
       - key: DATABASE_URL
-        fromDatabase:
-          name: aetherpulse-postgres
-          property: connectionString
+        value: sqlite:///./aetherpulse_local.db
       - key: CORS_ORIGINS
         sync: false
       - key: OPENAI_API_KEY
