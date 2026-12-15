@@ -1,5 +1,7 @@
 # AetherPulse — Global LLM Observability Dashboard
 
+- **Live Dashboard:** https://aetherpulse-web.onrender.com
+
 A full-stack, cloud-ready **LLM Observability, Cost Analytics, OpenTelemetry Tracing, and Intelligent Failure Detection Platform** built with **React + Tailwind CSS + Chart.js (PWA)** and **Python FastAPI + SQLAlchemy + Alembic + PostgreSQL**.
 
 ## Architecture
